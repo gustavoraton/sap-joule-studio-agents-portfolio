@@ -1,0 +1,21 @@
+apiVersion: asset.sap/v1
+kind: Asset
+type: mcp-server
+
+metadata:
+  name: sap-s4-ce-billingdocumentrequest-0001-mcp-server
+  description: Exposes SAP S/4HANA Billing Document Request OData API as MCP tools for overdue balance approximation and collections flagging support
+  version: "1.0.0"
+  translation: mcp-translation/translation.json
+  apiSpec: mcp-translation/api-spec.edmx
+
+requires:
+  - name: CE_BILLINGDOCUMENTREQUEST_0001
+    kind: api
+    ordId: sap.s4:apiResource:CE_BILLINGDOCUMENTREQUEST_0001:v1
+
+provides:
+  apis:
+    - name: sap-s4-ce-billingdocumentrequest-0001-mcp-server
+      kind: mcp-server
+      ordId: customer.build:apiResource:customer-billing-inquiry-fc022.sap-s4-ce-billingdocumentrequest-0001-mcp-server:v1
