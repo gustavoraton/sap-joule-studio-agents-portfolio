@@ -1,0 +1,10 @@
+apiVersion: solution.sap/v1
+kind: Solution
+
+metadata:
+  name: ar-collections-prioritization-b094f
+  version: 1.0.0
+  description: Extends the SAP Receivables Payables Clearing Agent with custom collections prioritization logic — flags overdue receivables over 30 days, prioritizes high-value balances above EUR 10,000, and generates an executive collections summary inline in the agent response.
+
+assets:
+  - ref: ./assets/ar-collections-prioritization-agent-extension/asset.yaml

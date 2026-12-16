@@ -1,0 +1,22 @@
+apiVersion: asset.sap/v1
+kind: Asset
+
+metadata:
+  name: ar-collections-prioritization-agent-extension
+  description: Extends the Receivables Payables Clearing Agent with collections prioritization instructions — overdue flagging (30+ days), high-value classification (EUR 10,000 threshold), and an inline executive collections summary with aging buckets and top debtors.
+  version: 1.0.0
+
+type: agent-extension
+
+sourceRoot: "."
+
+provides:
+  extensions:
+    - descriptorFile: extension.yaml
+      name: ar-collections-prioritization-agent-extension
+
+requires:
+  - name: receivables-payables-clearing-agent
+    kind: agent
+    version: "1.0.0"
+    ordId: sap.agtrpc:agent:receivables-payables-clearing-agent:v1
