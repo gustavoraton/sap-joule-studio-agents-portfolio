@@ -7,11 +7,11 @@ Repositório com a arquitetura, prompts e configurações de integração (MCP +
 ### 1. Agente de Consulta de Faturamento (SAP S/4HANA Cloud)
 - **Objetivo:** Consultar status de faturas e dados de clientes em linguagem natural.
 - **Integração:** Servidor **MCP (Model Context Protocol)** conectado às APIs OData públicas do SAP S/4HANA Cloud.
-- **Arquivos:** Veja a pasta `/01-agente-faturamento-s4hana`.
+- **Arquivos:** Veja a pasta `/Customer Billing Agent`.
 
 ### 2. Extensão de Assistente Padrão SAP
 - **Objetivo:** Adicionar regras de negócio customizadas e pós-processamento sem alterar o core da SAP.
-- **Arquivos:** Veja a pasta `/02-extensao-assistente-sap`.
+- **Arquivos:** Veja a pasta `/Overdue Receivables Escalation Extension`.
 
 ## Tecnologias utilizadas
 - SAP BTP & SAP Joule Studio
